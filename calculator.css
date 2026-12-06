@@ -1,0 +1,18 @@
+#outcome {font-size:1.65rem; line-height:1.2; color:#075e59}
+
+.check {display:flex;align-items:start;gap:9px;font-weight:400;margin:7px 0}
+input[type=checkbox] {width:auto;accent-color:#08665f;margin-top:6px}
+table {width:100%;border-collapse:collapse}
+th,td {text-align:left;padding:7px 4px;border-bottom:1px solid #d4e2e5;vertical-align:top}
+.joints td {text-align:center}
+.joints th[scope=row] {font-weight:400}
+fieldset {border-top:1px solid #d4e2e5;padding-top:7px}
+legend {padding-right:7px}
+.source {font-size:.75rem;white-space:nowrap}
+summary {cursor:pointer;padding:4px 0}
+#results[data-state=met] {background:#e5f4ef}
+#results[data-state=not-met] {background:#fae8e5}
+#results[data-state=pending] {background:#fff3d9}
+#detail-list dt {font-weight:700;margin-top:10px}
+#detail-list dd {font-size:.9rem;font-weight:400;margin-bottom:4px}
+#detail-list ul {margin:3px 0;padding-left:21px}
